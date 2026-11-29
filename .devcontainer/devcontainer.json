@@ -1,0 +1,14 @@
+{
+  "name": "Laboratorio C",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-vscode.cpptools"
+      ],
+      "settings": {
+        "editor.inlineSuggest.enabled": false,
+        "files.autoSave": "afterDelay"
+      }
+    }
+  }
+}
